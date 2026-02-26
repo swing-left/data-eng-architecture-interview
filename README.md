@@ -21,7 +21,7 @@ We will use [https://excalidraw.com](https://excalidraw.com) to diagram a potent
 
 Assume that inbound data may contain partial models, dirty inputs, and arrive in a variety of formats. You may use any libraries, or platforms you have experience with.
 
-## Part 3: File Parsing (40m)
+## Optional Part 3: File Parsing (40m)
 
 Congrats: the team has decided to move forward with your data processing architecutre!
 
